@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam - Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container exam-container">
+        <div class="exam-header glass-card">
+            <div class="student-info">
+                <span>ID: <strong id="displayId">--</strong></span>
+                <span>Name: <strong id="displayName">--</strong></span>
+            </div>
+            <div class="timer" id="timer">Time Left: 15:00</div>
+        </div>
+
+        <div class="glass-card question-card" id="examContainer">
+            <div id="loading" class="spinner-container">
+                <div class="spinner"></div>
+                <p>Loading questions...</p>
+            </div>
+
+            <div id="questionWrapper" class="hidden">
+                <div class="progress-bar">
+                    <div class="progress" id="progressIndicator"></div>
+                </div>
+                <h3 id="questionTracker">Question 1 of N</h3>
+                <h2 id="questionText">Question text goes here?</h2>
+                <div class="options-grid" id="optionsContainer">
+                    <!-- Options populated via JS -->
+                </div>
+                <div class="navigation-buttons">
+                    <button class="btn secondary-btn" id="prevBtn" disabled>Previous</button>
+                    <button class="btn primary-btn" id="nextBtn">Next</button>
+                    <button class="btn action-btn hidden" id="submitBtn">Submit Exam</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

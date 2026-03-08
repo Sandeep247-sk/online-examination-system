@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam - Result</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Confetti for premium feel -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="container result-page">
+        <div class="glass-card result-card">
+            <h1 class="logo">Edu<span class="highlight">Test</span></h1>
+            <h2>Exam Completed!</h2>
+            
+            <div class="score-circle">
+                <div class="score-text">
+                    <span id="scoreValue">--</span>%
+                </div>
+            </div>
+
+            <div class="result-details">
+                <p>Student Name: <strong id="studentNameDisplay">--</strong></p>
+                <p>Score: <strong id="scoreFraction">--/--</strong></p>
+                <p>Status: <strong id="passStatus" class="highlight">--</strong></p>
+            </div>
+
+            <button class="btn primary-btn" onclick="window.location.href='index.html'">Go to Home</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

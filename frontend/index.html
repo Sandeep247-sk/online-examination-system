@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <h1 class="logo">Edu<span class="highlight">Test</span></h1>
+            <h2>Student Portal</h2>
+            <p class="subtitle">Enter your details to start the examination</p>
+            
+            <form id="loginForm" class="form">
+                <div class="input-group">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" required placeholder="e.g. S101">
+                </div>
+                <div class="input-group">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" required placeholder="e.g. John Doe">
+                </div>
+                <button type="submit" class="btn primary-btn">Start Exam</button>
+                <p id="loginError" class="error-text hidden">Unable to connect to server. Ensure backend is running.</p>
+            </form>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
