@@ -1,0 +1,10 @@
+# Compiled Java class files
+*.class
+backend/bin/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.DS_Store
